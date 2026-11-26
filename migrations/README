@@ -1,0 +1,17 @@
+CareLine database migrations
+
+Alembic uses the same DATABASE_URL that the voice worker and jobs process use.
+migrations/env.py reads the validated application settings and supplies the
+SQLAlchemy model metadata for schema comparisons.
+
+From the repository root, apply all committed revisions with:
+
+    uv run alembic upgrade head
+
+To generate SQL without applying it, run:
+
+    uv run alembic upgrade head --sql
+
+Local SQLite runs can create tables through AUTO_CREATE_SCHEMA. Use Alembic
+for a migration-managed database and set AUTO_CREATE_SCHEMA=false when
+starting the application against that schema.

@@ -1,0 +1,7 @@
+{
+  "name": "CareLine outbound",
+  "address": "SIP_PROVIDER_SIGNALING_ADDRESS",
+  "numbers": [
+    "PROVIDER_OWNED_E164_NUMBER"
+  ]
+}

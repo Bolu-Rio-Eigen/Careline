@@ -1,0 +1,18 @@
+[
+  {
+    "facility_id": "FAC-REPLACE-ME",
+    "name": "Replace with operator-verified facility name",
+    "google_place_id": "Replace with exact Google Place ID",
+    "address": "Replace with verified address",
+    "latitude": 6.5244,
+    "longitude": 3.3792,
+    "services": ["maternity_urgent"],
+    "verification_status": "pending",
+    "verified_at": null,
+    "emergency_24h": false,
+    "availability_channel": "dashboard",
+    "referral_status": "suspended",
+    "contact_phone": null,
+    "doctor_email": null
+  }
+]

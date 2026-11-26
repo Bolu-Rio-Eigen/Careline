@@ -1,0 +1,15 @@
+{
+  "name": "CareLine calls",
+  "rule": {
+    "dispatchRuleIndividual": {
+      "roomPrefix": "careline-call-"
+    }
+  },
+  "roomConfig": {
+    "agents": [
+      {
+        "agentName": "careline-agent"
+      }
+    ]
+  }
+}

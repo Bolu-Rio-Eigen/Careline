@@ -1,0 +1,8 @@
+{
+  "trunk": {
+    "name": "CareLine inbound",
+    "numbers": [
+      "PROVIDER_OWNED_E164_NUMBER"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "sip_number": "PROVIDER_OWNED_E164_NUMBER",
+  "sip_trunk_id": "LIVEKIT_OUTBOUND_TRUNK_ID",
+  "sip_call_to": "TEST_HANDSET_E164_NUMBER",
+  "room_name": "careline-outbound-smoke",
+  "participant_identity": "sip-outbound-test",
+  "participant_name": "CareLine outbound test",
+  "wait_until_answered": true
+}

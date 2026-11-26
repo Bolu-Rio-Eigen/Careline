@@ -1,0 +1,31 @@
+# Local Python environments, caches, and package metadata
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+*.egg-info/
+
+# Database files created by local runs
+*.db
+*.sqlite
+*.sqlite3
+
+# Local call audio and recordings
+*.wav
+*.mp3
+*.ogg
+
+# Local settings and credentials, with the shared template kept in Git
+.env*
+!.env.example
+
+# Filled-in SIP configs, with the example JSON files kept in Git
+config/livekit/*.json
+!config/livekit/*.example.json
+
+# Operating system metadata and private key files
+.DS_Store
+*.pem
